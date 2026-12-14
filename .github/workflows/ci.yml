@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install tselora from PyPI
-        run: pip install tselora==0.1.16
+        run: pip install tselora==0.1.18
       - name: Import tselora
         run: python -c "import tselora"
       - name: Compile examples

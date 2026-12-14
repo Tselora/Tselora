@@ -34,4 +34,4 @@ npm test
 npm run build
 ```
 
-Explorer is **not** inside the PyPI wheel. The collector remains `tselora serve`.
+Explorer is **not** inside the PyPI wheel. After `npm run build`, `tselora serve --ui-dir ui/dist` serves this app from the collector. `npm run dev` is the live-reload path.
